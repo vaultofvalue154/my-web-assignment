@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover the new sports at SRC Sports Academy, including wrestling, taekwondo, judo, and volleyball, plus an interactive Q and A area.">
+  <title>SRC Sports Academy | New Activities</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="utility-bar">
+      <a class="brand" href="index.html" aria-label="SRC Sports Academy home">
+        <span class="brand-mark">SRC</span>
+        <span class="brand-copy">
+          <span class="brand-title">Sports Academy</span>
+          <span class="brand-subtitle">Pentecost University</span>
+        </span>
+      </a>
+
+      <div class="utility-actions">
+        <div class="social-links compact-social" aria-label="Social media links">
+          <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Follow us on Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="Follow us on X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Follow us on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noreferrer" aria-label="Watch us on YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        </div>
+
+        <form class="header-search" data-global-search aria-label="Search academy content">
+          <label class="sr-only" for="site-search-activities">Search sports and programmes</label>
+          <input id="site-search-activities" name="q" type="search" placeholder="Search sports, coaches, sessions">
+          <button type="submit">Search</button>
+        </form>
+
+        <button class="contrast-toggle" type="button" data-contrast-toggle aria-pressed="false">High Contrast</button>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- NAV: if you add or rename pages, update this block in ALL html files -->
+    <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="programmes.html">Programmes</a></li>
+        <li><a href="activities.html" aria-current="page">New Activities</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+      <a class="button button-primary nav-cta" href="book.html">Book Now</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container narrow">
+        <p class="eyebrow">New Academy Expansion</p>
+        <h1>Four new sports are giving the academy a sharper and more exciting identity.</h1>
+        <p class="lead">Wrestling, taekwondo, judo, and volleyball introduce new audiences, stronger skill diversity, and more reasons for the wider community to engage with SRC Sports Academy.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container card-grid feature-grid">
+        <article class="programme-card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Traditional_Wrestling_Match.jpg" alt="Wrestlers during a competitive bout" loading="lazy">
+          <div class="card-copy">
+            <span class="tag">Wrestling</span>
+            <h2>Wrestling</h2>
+            <p>A powerful new option for students who want controlled contact sport, grit, and grappling intelligence.</p>
+          </div>
+        </article>
+
+        <article class="programme-card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Taekwondo_(8196107830).jpg" alt="Taekwondo competitor throwing a kick" loading="lazy">
+          <div class="card-copy">
+            <span class="tag">Taekwondo</span>
+            <h2>Taekwondo</h2>
+            <p>Blends athleticism, self-discipline, and belt-based progression in a highly visual martial arts path.</p>
+          </div>
+        </article>
+
+        <article class="programme-card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Judo_(8264140354).jpg" alt="Judoka in a competition exchange" loading="lazy">
+          <div class="card-copy">
+            <span class="tag">Judo</span>
+            <h2>Judo</h2>
+            <p>Teaches control, balance, throwing technique, and respectful competition from the first session.</p>
+          </div>
+        </article>
+
+        <article class="programme-card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/f/f7/Volleyball_(4).jpg" alt="Volleyball players challenging for a point" loading="lazy">
+          <div class="card-copy">
+            <span class="tag">Volleyball</span>
+            <h2>Volleyball</h2>
+            <p>A fast team sport that supports communication, movement timing, and broad community participation.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-accent">
+      <div class="container split-layout">
+        <article>
+          <div class="section-heading align-left">
+            <p class="eyebrow">Why These Sports Matter</p>
+            <h2>Broader reach, stronger identity, and more pathways for student talent</h2>
+          </div>
+          <p>The new activities strengthen the academy in three ways: they diversify participation, deepen the academy’s competitive identity, and create stronger visibility for sponsors and external partners interested in fast-growing programmes.</p>
+          <ul class="check-list">
+            <li>More opportunities for beginners and spectators to join in</li>
+            <li>Greater gender and age-group flexibility across programmes</li>
+            <li>Better storytelling through visually engaging training and events</li>
+            <li>Higher potential for community-based bookings and partnerships</li>
+          </ul>
+        </article>
+
+        <aside class="info-panel">
+          <p class="panel-label">Community View</p>
+          <h3>Open invitation</h3>
+          <p>Local residents can explore the new sports, ask questions, and use the booking page to request introductory training sessions.</p>
+          <a class="button button-secondary" href="book.html">Request a Trial Session</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Interactive Q&amp;A</p>
+          <h2>Questions the community is already asking</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Do I need prior experience before joining taekwondo or judo?</summary>
+            <p>No. Beginner tracks are available, and new members start with safety, movement basics, and confidence-building drills.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can parents or community members book volleyball or wrestling sessions?</summary>
+            <p>Yes. The academy accepts community interest through the online booking form, then follows up through the email-based booking process.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Which new sport is best for general fitness?</summary>
+            <p>Volleyball and wrestling are great for cardio and overall body work, while judo and taekwondo add agility, balance, and discipline benefits.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Will these sports appear in future competitions?</summary>
+            <p>Yes. The academy is positioning them for internal showcases, community competitions, and longer-term regional exposure.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>SRC Sports Academy</h2>
+        <p>Modern student sport. Community energy. Stronger representation for Pentecost University.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="programmes.html">All programmes</a></li>
+          <li><a href="events.html">Upcoming events</a></li>
+          <li><a href="register.html">Register now</a></li>
+          <li><a href="book.html">Book a session</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Connect</h3>
+        <div class="social-links" aria-label="Footer social media links">
+          <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noreferrer" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span data-current-year>2026</span> SRC Sports Academy.</p>
+      <p>Visitor counter: <span data-total-visits>0</span> total visits across this browser.</p>
+    </div>
+  </footer>
+</body>
+</html>

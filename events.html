@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Upcoming SRC Sports Academy fixtures, event schedules, training showcases, and attendance information.">
+  <title>SRC Sports Academy | Events</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="utility-bar">
+      <a class="brand" href="index.html" aria-label="SRC Sports Academy home">
+        <span class="brand-mark">SRC</span>
+        <span class="brand-copy">
+          <span class="brand-title">Sports Academy</span>
+          <span class="brand-subtitle">Pentecost University</span>
+        </span>
+      </a>
+
+      <div class="utility-actions">
+        <div class="social-links compact-social" aria-label="Social media links">
+          <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Follow us on Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="Follow us on X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Follow us on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noreferrer" aria-label="Watch us on YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        </div>
+
+        <form class="header-search" data-global-search aria-label="Search academy content">
+          <label class="sr-only" for="site-search-events">Search sports and programmes</label>
+          <input id="site-search-events" name="q" type="search" placeholder="Search sports, coaches, sessions">
+          <button type="submit">Search</button>
+        </form>
+
+        <button class="contrast-toggle" type="button" data-contrast-toggle aria-pressed="false">High Contrast</button>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- NAV: if you add or rename pages, update this block in ALL html files -->
+    <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="programmes.html">Programmes</a></li>
+        <li><a href="activities.html">New Activities</a></li>
+        <li><a href="events.html" aria-current="page">Events</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+      <a class="button button-primary nav-cta" href="book.html">Book Now</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container narrow">
+        <p class="eyebrow">Events and Fixtures</p>
+        <h1>Upcoming competitions, exhibition days, and academy gatherings.</h1>
+        <p class="lead">Use the search below to filter fixtures by sport, venue, or activity type.</p>
+
+        <form class="inline-search centered-search" data-search-form aria-label="Search events on this page">
+          <label class="sr-only" for="event-search">Search event cards</label>
+          <input id="event-search" data-search-input data-search-target="event-directory" type="search" placeholder="Search football, open day, indoor, June">
+          <button type="button" class="button button-secondary" data-search-clear>Clear</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="event-directory" class="card-grid events-grid" data-search-scope>
+          <article class="event-card" data-search-item>
+            <span class="tag">Saturday, May 02, 2026</span>
+            <h2>Academy Open Day and Registration Drive</h2>
+            <p>Venue: Main Sports Complex</p>
+            <p>Time: 9:00 AM to 2:00 PM</p>
+            <p>Attendance: Open to students, parents, and community guests.</p>
+          </article>
+
+          <article class="event-card" data-search-item>
+            <span class="tag">Wednesday, May 06, 2026</span>
+            <h2>Football Tactical Showcase</h2>
+            <p>Venue: Main Field</p>
+            <p>Time: 4:30 PM</p>
+            <p>Attendance: Student teams, coaches, invited media volunteers.</p>
+          </article>
+
+          <article class="event-card" data-search-item>
+            <span class="tag">Saturday, May 09, 2026</span>
+            <h2>Volleyball Community Ladder</h2>
+            <p>Venue: Outdoor Sand Court</p>
+            <p>Time: 10:00 AM</p>
+            <p>Attendance: Community booking slots available.</p>
+          </article>
+
+          <article class="event-card" data-search-item>
+            <span class="tag">Thursday, May 14, 2026</span>
+            <h2>Martial Arts Demonstration Night</h2>
+            <p>Venue: Indoor Arena</p>
+            <p>Time: 6:00 PM</p>
+            <p>Attendance: Judo and taekwondo families, student spectators, partners.</p>
+          </article>
+
+          <article class="event-card" data-search-item>
+            <span class="tag">Saturday, May 23, 2026</span>
+            <h2>Rugby Conditioning Camp</h2>
+            <p>Venue: Upper Sports Park</p>
+            <p>Time: 8:00 AM</p>
+            <p>Attendance: Registered players and invited strength coaches.</p>
+          </article>
+
+          <article class="event-card" data-search-item>
+            <span class="tag">Friday, June 05, 2026</span>
+            <h2>Ballet and Gymnastics Performance Evening</h2>
+            <p>Venue: Creative Arts Hall</p>
+            <p>Time: 5:30 PM</p>
+            <p>Attendance: Public audience with seated ticket management in future versions.</p>
+          </article>
+        </div>
+
+        <p class="empty-state" data-empty-state hidden>No event matched that search. Try another keyword.</p>
+      </div>
+    </section>
+
+    <section class="section section-accent">
+      <div class="container split-layout">
+        <article class="content-card">
+          <h2>Attendance Information</h2>
+          <ul class="check-list">
+            <li>Arrive at least 20 minutes before scheduled start time.</li>
+            <li>Use the booking page for community and trial session requests.</li>
+            <li>Bring student ID or event confirmation where required.</li>
+            <li>Accessibility seating and support can be requested in advance.</li>
+          </ul>
+        </article>
+
+        <article class="content-card">
+          <h2>Fixture Display Notes</h2>
+          <p>This page is ready for future integration with dynamic calendars, attendance counters, online tickets, or payment-enabled event registration.</p>
+          <a class="button button-secondary" href="book.html">Book Attendance Support</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>SRC Sports Academy</h2>
+        <p>Modern student sport. Community energy. Stronger representation for Pentecost University.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="blog.html">Read updates</a></li>
+          <li><a href="programmes.html">Browse programmes</a></li>
+          <li><a href="register.html">Register now</a></li>
+          <li><a href="book.html">Book a session</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Connect</h3>
+        <div class="social-links" aria-label="Footer social media links">
+          <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noreferrer" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span data-current-year>2026</span> SRC Sports Academy.</p>
+      <p>Visitor counter: <span data-total-visits>0</span> total visits across this browser.</p>
+    </div>
+  </footer>
+</body>
+</html>

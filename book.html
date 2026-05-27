@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book a sports training session online with SRC Sports Academy through an accessible email-based request form.">
+  <title>SRC Sports Academy | Book Online</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="utility-bar">
+      <a class="brand" href="index.html" aria-label="SRC Sports Academy home">
+        <span class="brand-mark">SRC</span>
+        <span class="brand-copy">
+          <span class="brand-title">Sports Academy</span>
+          <span class="brand-subtitle">Pentecost University</span>
+        </span>
+      </a>
+
+      <div class="utility-actions">
+        <div class="social-links compact-social" aria-label="Social media links">
+          <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Follow us on Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="Follow us on X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Follow us on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noreferrer" aria-label="Watch us on YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        </div>
+
+        <form class="header-search" data-global-search aria-label="Search academy content">
+          <label class="sr-only" for="site-search-book">Search sports and programmes</label>
+          <input id="site-search-book" name="q" type="search" placeholder="Search sports, coaches, sessions">
+          <button type="submit">Search</button>
+        </form>
+
+        <button class="contrast-toggle" type="button" data-contrast-toggle aria-pressed="false">High Contrast</button>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- NAV: if you add or rename pages, update this block in ALL html files -->
+    <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="programmes.html">Programmes</a></li>
+        <li><a href="activities.html">New Activities</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+      <a class="button button-primary nav-cta" href="book.html" aria-current="page">Book Now</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container narrow">
+        <p class="eyebrow">Book Online</p>
+        <h1>Request a training session with an accessible email-based booking flow.</h1>
+        <p class="lead">This booking form is keyboard-friendly, labeled for screen readers, and designed to validate details clearly before sending a request.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container form-layout">
+        <form id="booking-form" class="form-card captcha-form" data-form-type="booking" data-success-target="booking-result" novalidate>
+          <fieldset>
+            <legend>Contact Details</legend>
+
+            <label for="booking-name">Full name</label>
+            <input id="booking-name" name="fullName" type="text" autocomplete="name" required>
+
+            <label for="booking-email">Email address</label>
+            <input id="booking-email" name="email" type="email" autocomplete="email" required>
+
+            <label for="booking-phone">Phone number</label>
+            <input id="booking-phone" name="phone" type="tel" autocomplete="tel" required>
+          </fieldset>
+
+          <fieldset>
+            <legend>Booking Details</legend>
+
+            <label for="booking-sport">Sport</label>
+            <select id="booking-sport" name="sport" required>
+              <option value="">Choose a sport</option>
+              <option>Football</option>
+              <option>Rugby</option>
+              <option>Ballet</option>
+              <option>Table Tennis</option>
+              <option>Handball</option>
+              <option>Gymnastics</option>
+              <option>Wrestling</option>
+              <option>Taekwondo</option>
+              <option>Judo</option>
+              <option>Volleyball</option>
+            </select>
+
+            <label for="session-date">Preferred session date</label>
+            <input id="session-date" name="date" type="date" required>
+
+            <label for="session-type">Session type</label>
+            <select id="session-type" name="sessionType" required>
+              <option value="">Choose a format</option>
+              <option>Private trial session</option>
+              <option>Community group booking</option>
+              <option>Student athlete session</option>
+              <option>Parent and child introductory visit</option>
+            </select>
+
+            <label for="participants">Number of participants</label>
+            <input id="participants" name="participants" type="number" min="1" max="40" required>
+
+            <label for="booking-message">Booking notes</label>
+            <textarea id="booking-message" name="message" rows="5" placeholder="Share your preferred time, goals, or accessibility support needs"></textarea>
+          </fieldset>
+
+          <fieldset>
+            <legend>Accessibility and Consent</legend>
+
+            <label class="checkbox-row" for="support-check">
+              <input id="support-check" name="supportNeeded" type="checkbox">
+              <span>I may need accessibility support or seating guidance for this booking.</span>
+            </label>
+
+            <label class="checkbox-row" for="booking-consent">
+              <input id="booking-consent" name="consent" type="checkbox" required>
+              <span>I agree to be contacted by email regarding this booking request.</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="captcha-box">
+            <legend>CAPTCHA Verification</legend>
+            <p class="captcha-question" data-captcha-question>Loading challenge...</p>
+            <label for="booking-captcha">Enter the answer</label>
+            <div class="captcha-row">
+              <input id="booking-captcha" name="captchaAnswer" type="number" inputmode="numeric" required>
+              <button class="button button-secondary small-button" type="button" data-captcha-refresh>New challenge</button>
+            </div>
+            <p class="form-error" data-captcha-error aria-live="polite"></p>
+          </fieldset>
+
+          <button class="button button-primary full-width" type="submit">Prepare Booking Request</button>
+        </form>
+
+        <aside class="info-panel form-side">
+          <p class="panel-label">Booking Instructions</p>
+          <h2>Email-based booking system</h2>
+          <ol class="steps-list">
+            <li>Complete the form and pass the CAPTCHA check.</li>
+            <li>The page prepares a booking summary and email link.</li>
+            <li>Use the generated button to send the booking request through your email app.</li>
+          </ol>
+
+          <div id="booking-result" class="success-card" role="status" aria-live="polite">
+            <h3>Booking status</h3>
+            <p>Complete the form to generate your email-based request summary here.</p>
+          </div>
+
+          <a id="booking-email-link" class="button button-secondary full-width" href="#" hidden>Open Email Request</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>SRC Sports Academy</h2>
+        <p>Modern student sport. Community energy. Stronger representation for Pentecost University.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="programmes.html">Browse programmes</a></li>
+          <li><a href="events.html">Upcoming events</a></li>
+          <li><a href="register.html">Register now</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Connect</h3>
+        <div class="social-links" aria-label="Footer social media links">
+          <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noreferrer" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span data-current-year>2026</span> SRC Sports Academy.</p>
+      <p>Visitor counter: <span data-total-visits>0</span> total visits across this browser.</p>
+    </div>
+  </footer>
+</body>
+</html>

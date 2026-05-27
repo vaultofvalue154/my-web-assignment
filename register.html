@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register for SRC Sports Academy and subscribe to academy news, updates, and event announcements.">
+  <title>SRC Sports Academy | Register</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="utility-bar">
+      <a class="brand" href="index.html" aria-label="SRC Sports Academy home">
+        <span class="brand-mark">SRC</span>
+        <span class="brand-copy">
+          <span class="brand-title">Sports Academy</span>
+          <span class="brand-subtitle">Pentecost University</span>
+        </span>
+      </a>
+
+      <div class="utility-actions">
+        <div class="social-links compact-social" aria-label="Social media links">
+          <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Follow us on Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="Follow us on X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Follow us on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noreferrer" aria-label="Watch us on YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        </div>
+
+        <form class="header-search" data-global-search aria-label="Search academy content">
+          <label class="sr-only" for="site-search-register">Search sports and programmes</label>
+          <input id="site-search-register" name="q" type="search" placeholder="Search sports, coaches, sessions">
+          <button type="submit">Search</button>
+        </form>
+
+        <button class="contrast-toggle" type="button" data-contrast-toggle aria-pressed="false">High Contrast</button>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- NAV: if you add or rename pages, update this block in ALL html files -->
+    <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="programmes.html">Programmes</a></li>
+        <li><a href="activities.html">New Activities</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="register.html" aria-current="page">Register</a></li>
+      </ul>
+      <a class="button button-primary nav-cta" href="book.html">Book Now</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container narrow">
+        <p class="eyebrow">Membership Registration</p>
+        <h1>Join the academy and choose how you want to stay connected.</h1>
+        <p class="lead">This form supports sport registration, newsletter opt-in, and a simulated confirmation message after validation.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container form-layout">
+        <form id="register-form" class="form-card captcha-form" data-form-type="register" data-success-target="register-result" novalidate>
+          <fieldset>
+            <legend>Your Details</legend>
+
+            <label for="full-name">Full name</label>
+            <input id="full-name" name="fullName" type="text" autocomplete="name" required>
+
+            <label for="email-address">Email address</label>
+            <input id="email-address" name="email" type="email" autocomplete="email" required>
+
+            <label for="phone-number">Phone number</label>
+            <input id="phone-number" name="phone" type="tel" autocomplete="tel" placeholder="+233" required>
+
+            <label for="member-type">I am registering as</label>
+            <select id="member-type" name="memberType" required>
+              <option value="">Select one</option>
+              <option>Student athlete</option>
+              <option>Community member</option>
+              <option>Parent or guardian</option>
+              <option>Volunteer supporter</option>
+            </select>
+          </fieldset>
+
+          <fieldset>
+            <legend>Academy Preferences</legend>
+
+            <label for="sport-interest">Preferred sport</label>
+            <select id="sport-interest" name="sport" required>
+              <option value="">Choose a sport</option>
+              <option>Football</option>
+              <option>Rugby</option>
+              <option>Ballet</option>
+              <option>Table Tennis</option>
+              <option>Handball</option>
+              <option>Gymnastics</option>
+              <option>Wrestling</option>
+              <option>Taekwondo</option>
+              <option>Judo</option>
+              <option>Volleyball</option>
+            </select>
+
+            <label for="experience-level">Experience level</label>
+            <select id="experience-level" name="experience" required>
+              <option value="">Choose level</option>
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+
+            <label for="goals">Training goals</label>
+            <textarea id="goals" name="goals" rows="5" placeholder="Tell us what you want to improve"></textarea>
+          </fieldset>
+
+          <fieldset>
+            <legend>Communication</legend>
+
+            <label class="checkbox-row" for="newsletter-optin">
+              <input id="newsletter-optin" name="newsletter" type="checkbox">
+              <span>Subscribe me to academy news, event updates, and training announcements.</span>
+            </label>
+
+            <label class="checkbox-row" for="consent-check">
+              <input id="consent-check" name="consent" type="checkbox" required>
+              <span>I confirm that the information provided is accurate and suitable for academy contact.</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="captcha-box">
+            <legend>CAPTCHA Verification</legend>
+            <p class="captcha-question" data-captcha-question>Loading challenge...</p>
+            <label for="register-captcha">Enter the answer</label>
+            <div class="captcha-row">
+              <input id="register-captcha" name="captchaAnswer" type="number" inputmode="numeric" required>
+              <button class="button button-secondary small-button" type="button" data-captcha-refresh>New challenge</button>
+            </div>
+            <p class="form-error" data-captcha-error aria-live="polite"></p>
+          </fieldset>
+
+          <button class="button button-primary full-width" type="submit">Submit Registration</button>
+        </form>
+
+        <aside class="info-panel form-side">
+          <p class="panel-label">What Happens Next</p>
+          <h2>Simulated confirmation flow</h2>
+          <p>After a valid submission, the page displays a confirmation message and explains that an email response would be sent to the registered address in a real system.</p>
+          <div id="register-result" class="success-card" role="status" aria-live="polite">
+            <h3>Registration status</h3>
+            <p>Complete the form to see your confirmation summary here.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>SRC Sports Academy</h2>
+        <p>Modern student sport. Community energy. Stronger representation for Pentecost University.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="programmes.html">Browse programmes</a></li>
+          <li><a href="blog.html">Read academy updates</a></li>
+          <li><a href="events.html">Upcoming events</a></li>
+          <li><a href="book.html">Book a session</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Connect</h3>
+        <div class="social-links" aria-label="Footer social media links">
+          <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noreferrer" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span data-current-year>2026</span> SRC Sports Academy.</p>
+      <p>Visitor counter: <span data-total-visits>0</span> total visits across this browser.</p>
+    </div>
+  </footer>
+</body>
+</html>

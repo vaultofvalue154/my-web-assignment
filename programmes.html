@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore training programmes, coaching teams, schedules, and player development pathways at SRC Sports Academy.">
+  <title>SRC Sports Academy | Programmes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="utility-bar">
+      <a class="brand" href="index.html" aria-label="SRC Sports Academy home">
+        <span class="brand-mark">SRC</span>
+        <span class="brand-copy">
+          <span class="brand-title">Sports Academy</span>
+          <span class="brand-subtitle">Pentecost University</span>
+        </span>
+      </a>
+
+      <div class="utility-actions">
+        <div class="social-links compact-social" aria-label="Social media links">
+          <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Follow us on Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="Follow us on X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Follow us on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noreferrer" aria-label="Watch us on YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        </div>
+
+        <form class="header-search" data-global-search aria-label="Search academy content">
+          <label class="sr-only" for="site-search-programmes">Search sports and programmes</label>
+          <input id="site-search-programmes" name="q" type="search" placeholder="Search sports, coaches, sessions">
+          <button type="submit">Search</button>
+        </form>
+
+        <button class="contrast-toggle" type="button" data-contrast-toggle aria-pressed="false">High Contrast</button>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- NAV: if you add or rename pages, update this block in ALL html files -->
+    <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="programmes.html" aria-current="page">Programmes</a></li>
+        <li><a href="activities.html">New Activities</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+      <a class="button button-primary nav-cta" href="book.html">Book Now</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container narrow">
+        <p class="eyebrow">Academy Programmes</p>
+        <h1>Schedules, coaching tracks, and structured team pages for every sport.</h1>
+        <p class="lead">Search the directory below to filter programmes by sport, coach, venue, or training style.</p>
+
+        <form class="inline-search centered-search" data-search-form aria-label="Search programmes on this page">
+          <label class="sr-only" for="programme-search">Search programme cards</label>
+          <input id="programme-search" data-search-input data-search-target="programme-directory" type="search" placeholder="Search football, Coach Mensah, indoor, beginner">
+          <button type="button" class="button button-secondary" data-search-clear>Clear</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="programme-directory" class="card-grid programme-grid" data-search-scope>
+          <article class="programme-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Playing_in_action_on_a_football_pitch.jpg" alt="Footballers competing on a pitch" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">Existing Programme</span>
+              <h2>Football Development Track</h2>
+              <p>Coach Mensah leads technical work, small-sided games, and weekend match preparation.</p>
+              <ul class="meta-list">
+                <li>Venue: Main Field</li>
+                <li>Days: Monday and Thursday</li>
+                <li>Level: Beginner to elite</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="programme-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Rugby_match,.jpg" alt="Rugby players in open play" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">Existing Programme</span>
+              <h2>Rugby Conditioning Unit</h2>
+              <p>Coach Addae combines contact preparation, tactical spacing, and strength sessions.</p>
+              <ul class="meta-list">
+                <li>Venue: Upper Sports Park</li>
+                <li>Days: Tuesday and Saturday</li>
+                <li>Level: Intermediate and advanced</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="programme-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/f6/Ballet-dancer_01.jpg" alt="Ballet dancer mid-performance" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">Existing Programme</span>
+              <h2>Ballet Performance Studio</h2>
+              <p>Coach Owusu develops posture, mobility, expressive confidence, and showcase readiness.</p>
+              <ul class="meta-list">
+                <li>Venue: Creative Arts Hall</li>
+                <li>Days: Wednesday and Friday</li>
+                <li>Level: Open entry</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="programme-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Table_Tennis.jpg" alt="Table tennis player returning a shot" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">Existing Programme</span>
+              <h2>Table Tennis Precision Lab</h2>
+              <p>Coach Acquah focuses on serve variation, reflex training, and singles strategy.</p>
+              <ul class="meta-list">
+                <li>Venue: Indoor Games Room</li>
+                <li>Days: Tuesday and Friday</li>
+                <li>Level: All levels</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="programme-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Handball_match.jpg" alt="Handball teams competing indoors" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">Existing Programme</span>
+              <h2>Handball Team Sessions</h2>
+              <p>Coach Biney structures tactical lanes, defense transitions, and team rhythm.</p>
+              <ul class="meta-list">
+                <li>Venue: Indoor Court</li>
+                <li>Days: Monday and Thursday</li>
+                <li>Level: Student squads</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="programme-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Gymnastics_flexibility.jpg" alt="Gymnast showing flexibility during training" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">Existing Programme</span>
+              <h2>Gymnastics Balance Series</h2>
+              <p>Coach Laryea guides balance work, flexibility, and routine discipline for academy talent.</p>
+              <ul class="meta-list">
+                <li>Venue: Flex Hall</li>
+                <li>Days: Wednesday and Saturday</li>
+                <li>Level: Youth and students</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="programme-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Traditional_Wrestling_Match.jpg" alt="Wrestlers competing in a match" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">New Programme</span>
+              <h2>Wrestling Power Clinic</h2>
+              <p>Coach Salifu leads controlled grappling, takedown basics, and mental resilience drills.</p>
+              <ul class="meta-list">
+                <li>Venue: Multi-Purpose Mat Zone</li>
+                <li>Days: Tuesday and Friday</li>
+                <li>Level: Intro and advanced groups</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="programme-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Taekwondo_(8196107830).jpg" alt="Taekwondo athlete kicking during competition" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">New Programme</span>
+              <h2>Taekwondo Discipline Track</h2>
+              <p>Coach Kimani blends form work, controlled sparring, and self-control practices.</p>
+              <ul class="meta-list">
+                <li>Venue: Martial Arts Studio</li>
+                <li>Days: Monday and Friday</li>
+                <li>Level: Beginner to intermediate</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="programme-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Judo_(8264140354).jpg" alt="Judo match during a tournament" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">New Programme</span>
+              <h2>Judo Throwing Fundamentals</h2>
+              <p>Coach Takyi teaches safe landing, throws, grip awareness, and respectful competition.</p>
+              <ul class="meta-list">
+                <li>Venue: Martial Arts Studio</li>
+                <li>Days: Thursday and Saturday</li>
+                <li>Level: Open entry</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="programme-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/f7/Volleyball_(4).jpg" alt="Volleyball players contesting a ball at the net" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">New Programme</span>
+              <h2>Volleyball Team Builder</h2>
+              <p>Coach Nyarko develops serving consistency, receiving patterns, and team communication.</p>
+              <ul class="meta-list">
+                <li>Venue: Outdoor Sand Court</li>
+                <li>Days: Wednesday and Sunday</li>
+                <li>Level: All levels</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-state" data-empty-state hidden>No programme matched that search. Try another keyword.</p>
+      </div>
+    </section>
+
+    <section class="section section-accent">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Coach Management Pages</p>
+          <h2>Structured content areas for teams, schedules, and player profiles</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Team Boards</h3>
+            <p>Each sport card can connect to a future team page where coaches post attendance notes, upcoming drills, and squad updates.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Schedule Blocks</h3>
+            <p>Current training days are already structured and easy to expand into a full event calendar or booking system.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Player Spotlights</h3>
+            <p>Player achievements and profiles can be added to support morale, performance visibility, and sponsorship interest.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>SRC Sports Academy</h2>
+        <p>Modern student sport. Community energy. Stronger representation for Pentecost University.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="activities.html">Explore new activities</a></li>
+          <li><a href="events.html">Check fixtures</a></li>
+          <li><a href="book.html">Book a session</a></li>
+          <li><a href="register.html">Register now</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Connect</h3>
+        <div class="social-links" aria-label="Footer social media links">
+          <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noreferrer" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span data-current-year>2026</span> SRC Sports Academy.</p>
+      <p>Visitor counter: <span data-total-visits>0</span> total visits across this browser.</p>
+    </div>
+  </footer>
+</body>
+</html>

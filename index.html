@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SRC Sports Academy at Pentecost University offers modern coaching, community bookings, and student sport development across football, rugby, ballet, martial arts, volleyball, and more.">
+  <title>SRC Sports Academy | Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="page-home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="utility-bar">
+      <a class="brand" href="index.html" aria-label="SRC Sports Academy home">
+        <span class="brand-mark">SRC</span>
+        <span class="brand-copy">
+          <span class="brand-title">Sports Academy</span>
+          <span class="brand-subtitle">Pentecost University</span>
+        </span>
+      </a>
+
+      <div class="utility-actions">
+        <div class="social-links compact-social" aria-label="Social media links">
+          <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Follow us on Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="Follow us on X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Follow us on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noreferrer" aria-label="Watch us on YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        </div>
+
+        <form class="header-search" data-global-search aria-label="Search academy content">
+          <label class="sr-only" for="site-search-home">Search sports and programmes</label>
+          <input id="site-search-home" name="q" type="search" placeholder="Search sports, coaches, sessions">
+          <button type="submit">Search</button>
+        </form>
+
+        <button class="contrast-toggle" type="button" data-contrast-toggle aria-pressed="false">High Contrast</button>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- NAV: if you add or rename pages, update this block in ALL html files -->
+    <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="programmes.html">Programmes</a></li>
+        <li><a href="activities.html">New Activities</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+      <a class="button button-primary nav-cta" href="book.html">Book Now</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero home-hero">
+      <video class="hero-video" autoplay muted loop playsinline poster="https://upload.wikimedia.org/wikipedia/commons/4/4b/Playing_in_action_on_a_football_pitch.jpg" aria-hidden="true">
+        <source src="https://commons.wikimedia.org/wiki/Special:FilePath/Special%20Olympics%20Basketball%20running%202024.webm" type="video/webm">
+      </video>
+      <div class="hero-backdrop"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Student Representative Council Initiative</p>
+          <h1>Train bold. Compete smart. Grow a campus sports culture that people remember.</h1>
+          <p class="lead">SRC Sports Academy is building a modern home for student athletes, coaches, parents, and community members through professional training, strong events, and easy online booking.</p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="book.html">Book a Session</a>
+            <a class="button button-secondary" href="register.html">Join the Academy</a>
+          </div>
+
+          <form class="inline-search" data-search-form aria-label="Search sports on this page">
+            <label class="sr-only" for="home-search">Search sports offered</label>
+            <input id="home-search" data-search-input data-search-target="home-sports-grid" type="search" placeholder="Try football, judo, ballet or volleyball">
+            <button type="button" class="button button-secondary" data-search-clear>Clear</button>
+          </form>
+
+          <div class="hero-metrics">
+            <article>
+              <strong>10</strong>
+              <span>Sports offered</span>
+            </article>
+            <article>
+              <strong>4</strong>
+              <span>New academy expansions</span>
+            </article>
+            <article>
+              <strong><span data-total-visits>0</span></strong>
+              <span>Total site visits on this browser</span>
+            </article>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <p class="panel-label">This Week</p>
+          <h2>Featured training focus</h2>
+          <ul class="feature-list">
+            <li>Monday: Football tactics and handball transitions</li>
+            <li>Wednesday: Ballet mobility and gymnastics balance work</li>
+            <li>Friday: Judo, taekwondo, and wrestling sparring clinic</li>
+            <li>Saturday: Open community volleyball and rugby conditioning</li>
+          </ul>
+          <a class="button button-secondary" href="events.html">View Fixtures</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Visual Showcase</p>
+          <h2>Every sport gets a stage</h2>
+          <p>Explore the academy’s full sports line-up with quick pathways into schedules, bookings, and registration.</p>
+        </div>
+
+        <div id="home-sports-grid" class="card-grid sports-grid" data-search-scope>
+          <article class="sport-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Playing_in_action_on_a_football_pitch.jpg" alt="Players contesting the ball during a football match" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">Football</span>
+              <h3>Football</h3>
+              <p>Competitive student squads, development sessions, and weekend community clinics.</p>
+            </div>
+          </article>
+
+          <article class="sport-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Rugby_match,.jpg" alt="Players competing in a rugby match" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">Rugby</span>
+              <h3>Rugby</h3>
+              <p>Strength, field awareness, and contact-readiness training for beginner and advanced athletes.</p>
+            </div>
+          </article>
+
+          <article class="sport-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/f6/Ballet-dancer_01.jpg" alt="A ballet dancer performing on stage" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">Ballet</span>
+              <h3>Ballet</h3>
+              <p>Technique, posture, flexibility, and expressive movement for campus performance teams.</p>
+            </div>
+          </article>
+
+          <article class="sport-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Table_Tennis.jpg" alt="A player preparing to return a table tennis shot" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">Table Tennis</span>
+              <h3>Table Tennis</h3>
+              <p>Fast-reaction drills and tactical play in a compact, high-focus training environment.</p>
+            </div>
+          </article>
+
+          <article class="sport-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Handball_match.jpg" alt="Athletes playing an indoor handball match" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">Handball</span>
+              <h3>Handball</h3>
+              <p>Team chemistry, wing speed, and shot creation with structured match preparation.</p>
+            </div>
+          </article>
+
+          <article class="sport-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Gymnastics_flexibility.jpg" alt="Gymnast stretching during a gymnastics routine" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">Gymnastics</span>
+              <h3>Gymnastics</h3>
+              <p>Balance, flexibility, core strength, and disciplined movement across levels.</p>
+            </div>
+          </article>
+
+          <article class="sport-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Traditional_Wrestling_Match.jpg" alt="Competitors grappling during a wrestling contest" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">Wrestling</span>
+              <h3>Wrestling</h3>
+              <p>New high-intensity grappling sessions designed for power, discipline, and control.</p>
+            </div>
+          </article>
+
+          <article class="sport-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Taekwondo_(8196107830).jpg" alt="A taekwondo athlete delivering a kick in competition" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">Taekwondo</span>
+              <h3>Taekwondo</h3>
+              <p>Agility, kicks, self-discipline, and belt-progress training for youth and adults.</p>
+            </div>
+          </article>
+
+          <article class="sport-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Judo_(8264140354).jpg" alt="Two judoka competing in a judo match" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">Judo</span>
+              <h3>Judo</h3>
+              <p>Throws, safe falls, and tactical positioning within a values-driven martial arts culture.</p>
+            </div>
+          </article>
+
+          <article class="sport-card" data-search-item>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/f7/Volleyball_(4).jpg" alt="Players contesting a point during a volleyball match" loading="lazy">
+            <div class="card-copy">
+              <span class="tag">Volleyball</span>
+              <h3>Volleyball</h3>
+              <p>New indoor and outdoor sessions focused on teamwork, serving, and match rhythm.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-state" data-empty-state hidden>No sport matched that search. Try a different keyword.</p>
+      </div>
+    </section>
+
+    <section class="section section-accent">
+      <div class="container split-layout">
+        <div>
+          <div class="section-heading align-left">
+            <p class="eyebrow">What The Platform Does</p>
+            <h2>Built for students, coaches, parents, and the surrounding community</h2>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <h3>Responsive booking flow</h3>
+              <p>Visitors can explore sports, choose a session, and send an email-based booking request from any device.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Structured coach content</h3>
+              <p>Programmes, team notes, schedules, and player spotlight sections keep academy communication organized.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Newsletter-ready registration</h3>
+              <p>New members can register cleanly, opt into updates, and complete a simple CAPTCHA check before submission.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Accessibility-first layout</h3>
+              <p>Skip links, semantic landmarks, labeled forms, keyboard-visible focus states, and high-contrast support are built in.</p>
+            </article>
+          </div>
+        </div>
+
+        <aside class="info-panel">
+          <p class="panel-label">Live Snapshot</p>
+          <h3>Why this matters now</h3>
+          <p>The academy is not only expanding with wrestling, taekwondo, judo, and volleyball. It is also building a digital front door that helps attract participation, recognition, and future sponsorship.</p>
+          <dl class="stats-list">
+            <div>
+              <dt>Current focus</dt>
+              <dd>Growth, visibility, and stronger community engagement</dd>
+            </div>
+            <div>
+              <dt>Future vision</dt>
+              <dd>Payments, dashboards, alumni connections, and partner sponsorship pages</dd>
+            </div>
+            <div>
+              <dt>This page visits</dt>
+              <dd><span data-page-visits>0</span></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Embedded Media</p>
+          <h2>Sports coverage that keeps the academy conversation active</h2>
+          <p>Use this section to connect students with wider global sports culture, current highlights, and inspiration.</p>
+        </div>
+
+        <div class="media-grid">
+          <article class="media-card">
+            <iframe src="https://www.youtube.com/embed/jVtB706YX-E?si=academy2026" title="Football highlights video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            <div class="card-copy">
+              <h3>Football Storytelling</h3>
+              <p>Feature official football highlights to keep athletes connected to tactical trends, teamwork, and elite performance moments.</p>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <iframe src="https://www.youtube.com/embed/videoseries?list=UUEMgJKWQjdYF3cFe3RmgrvA" title="Gymnastics highlights playlist" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            <div class="card-copy">
+              <h3>Gymnastics and Movement Inspiration</h3>
+              <p>Embedded playlist content supports technique study, body awareness, and inspiration across ballet and gymnastics programmes.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section">
+      <div class="container cta-banner">
+        <div>
+          <p class="eyebrow">Ready To Join?</p>
+          <h2>Choose a sport, reserve a session, and bring more energy to campus life.</h2>
+        </div>
+        <div class="cta-actions">
+          <a class="button button-primary" href="register.html">Register Today</a>
+          <a class="button button-secondary" href="programmes.html">Explore Programmes</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>SRC Sports Academy</h2>
+        <p>Modern student sport. Community energy. Stronger representation for Pentecost University.</p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="about.html">About the academy</a></li>
+          <li><a href="events.html">Upcoming events</a></li>
+          <li><a href="book.html">Book a training session</a></li>
+          <li><a href="media-sources.md">Media source log</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Connect</h3>
+        <div class="social-links" aria-label="Footer social media links">
+          <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noreferrer" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        </div>
+        <p class="footer-note">Media references are documented in <a href="media-sources.md">media-sources.md</a>.</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span data-current-year>2026</span> SRC Sports Academy.</p>
+      <p>Visitor counter: <span data-total-visits>0</span> total visits across this browser.</p>
+    </div>
+  </footer>
+</body>
+</html>
